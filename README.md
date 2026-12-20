@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Wellysson 👋</h1>
 
 <p align="center">
-  💻 Técnico em Informática · 🛡️ Help Desk N1 & Suporte Técnico · 🇧🇷 Balsas – MA
+  💻 Técnico em Informática · 🛡️ Help Desk N1 & Suporte Técnico · 🇧🇷 Brasil
 </p>
 
 ---
