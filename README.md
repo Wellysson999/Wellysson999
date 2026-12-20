@@ -15,7 +15,6 @@ Formado em **Técnico em Informática** pelo **IFMA – Campus São Raimundo das
 ![Linux Mint](https://img.shields.io/badge/Linux%20Mint-87CF3E?style=for-the-badge&logo=linux-mint&logoColor=white)
 ![Segurança da Informação](https://img.shields.io/badge/Seguran%C3%A7a%20da%20Informa%C3%A7%C3%A3o-1F2937?style=for-the-badge&logo=shieldsdotio&logoColor=white)
 ![Redes Básicas](https://img.shields.io/badge/Redes%20B%C3%A1sicas-0A66C2?style=for-the-badge&logo=cisco&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 - **Sistemas Operacionais:** Microsoft Windows e Linux Mint
 - **Suporte:** Help Desk N1, atendimento ao usuário e operações de TI
