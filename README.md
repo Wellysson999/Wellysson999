@@ -1,32 +1,33 @@
-<h1 align="center">Olá, eu sou o Wellysson 👋</h1>
+<h1 align="center">Hi, I'm Wellysson 👋</h1>
 
 <p align="center">
-  💻 Técnico em Informática · 🛡️ Help Desk N1 & Suporte Técnico · 🇧🇷 Brasil
+  📚 Programming & CS study log · 💻 Informatics Technician · 🇧🇷 Brazil
 </p>
 
 ---
 
-## 🎯 Sobre mim
-Formado em **Técnico em Informática** pelo **IFMA – Campus São Raimundo das Mangabeiras** (2022–2025 · 3.840h), em busca da minha **primeira oportunidade formal** na área de TI, com foco em **Help Desk N1**, **Suporte Técnico** e **Operações de TI**.
+## 🎯 About this profile
+I use this GitHub as a **study and practice space** — experimenting with code, taking notes, and tracking my progress across programming languages and computer science fundamentals.
 
-## 🧰 Sistemas & Competências
+## 🧰 Currently exploring
+- **Programming logic & fundamentals**
+- **Web basics** (HTML, CSS, JavaScript)
+- **CS & math rabbit holes** (algorithms, complexity, predictability)
 
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Linux Mint](https://img.shields.io/badge/Linux%20Mint-87CF3E?style=for-the-badge&logo=linux-mint&logoColor=white)
-![Segurança da Informação](https://img.shields.io/badge/Seguran%C3%A7a%20da%20Informa%C3%A7%C3%A3o-1F2937?style=for-the-badge&logo=shieldsdotio&logoColor=white)
-![Redes Básicas](https://img.shields.io/badge/Redes%20B%C3%A1sicas-0A66C2?style=for-the-badge&logo=cisco&logoColor=white)
+## 🌐 Languages
+- **Portuguese:** Native
+- **English:** Studying (reading, vocabulary, and comprehension practice)
 
-- **Sistemas Operacionais:** Microsoft Windows e Linux Mint
-- **Suporte:** Help Desk N1, atendimento ao usuário e operações de TI
-- **Base técnica:** noções de redes (IP, Gateway, DNS, DHCP) e boas práticas de segurança da informação
+## 📌 Study repositories
+- Coming soon as I push exercises, notes, and small experiments.
 
-## 📌 Formação & Projeto
-- **Técnico em Informática (Integrado ao Ensino Médio)** — IFMA Campus São Raimundo das Mangabeiras (2022–2025 · 3.840h)
-- **Projeto de Xadrez "A Grande Jogada"** — Renovando o Ciclo de Xadrez do IFMA Campus São Raimundo das Mangabeiras (96h · em execução)
+## 🕹️ Outside the terminal
+- **Anime & manga** fan
+- **Games:** *Skullgirls Mobile*, *Animaria*, and chess (*A Grande Jogada* extension project at IFMA)
+- **Music:** Synthwave, Drift Phonk, and classic NCS electronic tracks
 
-## 📫 Vamos conversar?
-
+## 📫 Links
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wellysson-da-silva-romão-2b79263aa)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wellyssonsilva999@gmail.com)
 
-<p align="center">⚔️ Fã de anime e sempre aprendendo algo novo</p>
+<p align="center">⚔️ Anime fan, always learning something new</p>
