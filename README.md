@@ -11,6 +11,14 @@
 ## 🎯 About this profile
 I use this GitHub as a **study and practice space** — experimenting with code, taking notes, and tracking my progress across programming languages and computer science fundamentals.
 
+## 🎓 Education
+<p>
+  <img src="https://img.shields.io/badge/IFMA-S%C3%A3o%20Raimundo%20das%20Mangabeiras-065f46?style=for-the-badge" alt="IFMA Campus" />
+  <img src="https://img.shields.io/badge/Degree-Informatics%20Technician-0f766e?style=for-the-badge" alt="Informatics Technician" />
+  <img src="https://img.shields.io/badge/Period-2022%E2%80%932025-334155?style=for-the-badge" alt="2022-2025" />
+  <img src="https://img.shields.io/badge/Workload-3%2C840h-1e293b?style=for-the-badge" alt="3,840h" />
+</p>
+
 ## 🧰 Currently exploring
 <p>
   <img src="https://img.shields.io/badge/Logic-Programming%20Basics-334155?style=for-the-badge" alt="Logic" />
