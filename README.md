@@ -48,7 +48,6 @@ I use this GitHub as a **study and practice space** — experimenting with code,
 </p>
 
 ## 📫 Links
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wellysson-da-silva-romão-2b79263aa)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wellyssonsilva999@gmail.com)
 
 <p align="center">⚔️ Anime fan, always learning something new</p>
